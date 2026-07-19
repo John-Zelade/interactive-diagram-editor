@@ -1,0 +1,66 @@
+export const nodedata: any = {
+  diagram: "13244f12-e0c6-4cd7-93bc-fd4ebb07d3b0",
+  type: "rect",
+  x: 120,
+  y: 200,
+  width: 60,
+  height: 60,
+  rotation: 0,
+  scale_x: 1,
+  scale_y: 1,
+  fill: "#00FF00",
+  stroke: "#000000",
+  stroke_width: 2,
+  opacity: 1,
+  draggable: true,
+  locked: false,
+  selectable: true,
+  visible: true,
+  connectable: true,
+  resizable: false,
+  z_index: 1,
+  group_id: null,
+  properties: {
+    rpm: 1450,
+    flow: 30,
+  },
+  style: {
+    cornerRadius: 5,
+    fontSize: 12,
+    textAlign: "center",
+  },
+  ports: [
+    {
+      x: 30,
+      y: 0,
+      type: "both",
+      position: "top",
+    },
+    {
+      x: 60,
+      y: 30,
+      type: "both",
+      position: "right",
+    },
+    {
+      x: 30,
+      y: 60,
+      type: "both",
+      position: "bottom",
+    },
+    {
+      x: 0,
+      y: 30,
+      type: "both",
+      position: "left",
+    },
+  ],
+};
+
+export const linkdata: any = {
+  diagram: "13244f12-e0c6-4cd7-93bc-fd4ebb07d3b0",
+  label: "Pipe 1",
+  type: "line",
+  points: [0, 100, 100, 0],
+  endpoints: [],
+};
